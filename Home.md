@@ -3,7 +3,7 @@ Welcome to the Apps.AI.Newsletter.Generator.and.Publisher wiki!
 # Prompt Engineering (Latest Status)
 I am using the GUI of Mistral Large for these experiments. These links are accessible to everyone.
 - [Scenario 1 (not in JSON format)](https://docs.google.com/document/d/1-X8_Go9aWdZJFdkERkq7bZcUf2mfOIB0QKRgPmKkyA0/edit?usp=sharing)
-- [Scenario 2 (in JSON format)](https://docs.google.com/document/d/1WYx5-ch4DriZ4KXNjM4zBI9gWq3SYz6sVJAQab_vAAI/edit?usp=sharing)
+- [Scenario 2 (in JSON format)](https://docs.google.com/document/d/1Hdw9NE9U4NMdungtR_eKfRzRTQMhc_HyefVeIlcOXt0/edit?usp=sharing)
 
 # Links
 These links are shared exclusively with @rocket.chat accounts within the team.
