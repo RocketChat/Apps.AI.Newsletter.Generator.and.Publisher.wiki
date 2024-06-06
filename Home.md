@@ -7,6 +7,8 @@ I am using the GUI of Mistral Large for these experiments. These links are acces
 - [Scenario 3 (in JSON format)](https://docs.google.com/document/d/1tpMEDH_Yg6fY6erioINRpzlgA01iNu1B7ilN0Ko-q6M/edit?usp=sharing)
 - [Scenario 4 (in JSON format)](https://docs.google.com/document/d/11h7xSAjYFoa8GL4alsGLmmHQdLSCaelDL6U4IydxWkM/edit?usp=sharing)
 
+I've used this site: [JSON to Markdown Table](https://kdelmonte.github.io/json-to-markdown-table/)
+
 # Links
 These links are shared exclusively with @rocket.chat accounts within the team.
 - [Timeline](https://docs.google.com/spreadsheets/d/1okTHxAlnXjVl--vz9zfu4z-fVUUFsi7QOzQOHXhv8Xs/edit#gid=0)
