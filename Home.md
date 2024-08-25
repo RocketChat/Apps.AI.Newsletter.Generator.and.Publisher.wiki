@@ -2,5 +2,5 @@ Welcome to the Apps.AI.Newsletter.Generator.and.Publisher wiki!
 
 # Prompt Engineering (Latest Status)
 I am using the GUI of Mistral Large for these experiments. These links are accessible to everyone.
-- [Scenario 1 (in JSON format)](https://docs.google.com/document/d/1XM9N0s4AG6We-_-eEaS1Wa4bKqJQWrYdsCQlKA4yAY0/edit?usp=sharing)
-- [Scenario 4 (in JSON format)](https://docs.google.com/document/d/11h7xSAjYFoa8GL4alsGLmmHQdLSCaelDL6U4IydxWkM/edit?usp=sharing)
+- [Product Release Article](https://docs.google.com/document/d/1PBgTGs4cHCZHOev4j7xSZ6QBhyrmzbvLmeBa66qHqwE/edit?usp=sharing)
+- [Community Engagement Newsletter](https://docs.google.com/document/d/1o469c-GVLHtJDg7ERXjXGJkX-LdH1aBj7mVbRI1M8UI/edit?usp=sharing)
